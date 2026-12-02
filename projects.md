@@ -19,12 +19,12 @@ The bulk of the was spent altering preexisting 3D model to accommodate the addit
    
 <table>
   <tr>
-    <td><img src="assets/img/TinkerCAD%20Circuit%20Phase%201.png" alt="Phase 1: Minimal Pressure Applied"><br><em>Phase 1: Minimal pressure applied</em></td>
-    <td><img src="assets/img/TinkerCAD%20Circuit%20Phase%202.png" alt="Phase 2: Light Pressure Applied"><br><em>Phase 2: Light pressure (green LED)</em></td>
+    <td><img src="assets/img/TinkerCAD%20Circuit%20Phase%201.png" alt="Phase 1: Minimal Pressure Applied"></td>
+    <td><img src="assets/img/TinkerCAD%20Circuit%20Phase%202.png" alt="Phase 2: Light Pressure Applied"></td>
   </tr>
   <tr>
-    <td><img src="assets/img/TinkerCAD%20Circuit%20Phase%203.png" alt="Phase 3: Moderate Pressure Applied"><br><em>Phase 3: Moderate pressure (yellow LED)</em></td>
-    <td><img src="assets/img/TinkerCAD%20Circuit%20Phase%204.png" alt="Phase 4: Heavy Pressure Applied"><br><em>Phase 4: Heavy pressure (red LED)</em></td>
+    <td><img src="assets/img/TinkerCAD%20Circuit%20Phase%203.png" alt="Phase 3: Moderate Pressure Applied"></td>
+    <td><img src="assets/img/TinkerCAD%20Circuit%20Phase%204.png" alt="Phase 4: Heavy Pressure Applied"></td>
   </tr>
 </table>
 
