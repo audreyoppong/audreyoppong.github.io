@@ -35,7 +35,7 @@ The bulk of the was spent altering preexisting 3D model to accommodate the addit
 
 #### The Outcome
 
-![Adapted Phoenix Hand v3 Prosthetic Prototype](assets/img/Prosthetic%20Hand.jpg)
+![Adapted Phoenix Hand v3 Prosthetic Prototype](assets/img/Prosthetic%20Hand.png)
 
 My final product will be a functional wearable prototype that detects varying levels of pressure applied to the FSR. The system will output a continuous PWM vibration intensity that corresponds to grip force and dynamically transition the RGB LED from Green (light) to Yellow (medium) to Red (high) based on pressure level.
 
