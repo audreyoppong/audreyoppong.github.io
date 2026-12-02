@@ -28,6 +28,9 @@ The bulk of the was spent altering preexisting 3D model to accommodate the addit
   </tr>
 </table>
 
+![Phase 1: Minimal Pressure Applied](assets/img/TinkerCAD%20Circuit%20Phase%201.png){: width="49%"} ![Phase 2: Light Pressure Applied](assets/img/TinkerCAD%20Circuit%20Phase%202.png){: width="49%"}
+![Phase 3: Moderate Pressure Applied](assets/img/TinkerCAD%20Circuit%20Phase%203.png){: width="49%"} ![Phase 4: Heavy Pressure Applied](assets/img/TinkerCAD%20Circuit%20Phase%204.png){: width="49%"}
+
   - Skills learned: C++ coding, Arduino Uno 
     - Using Youtube tutorials and [Adafruit](https://learn.adafruit.com/), I learned how the Arduino worked and got a general grasp of C++, which is quite similar to Java. The trickiest part was determining the thresholds for each pressure zone and distinguishing the vibration motor outputs from the RGB LED outputs.
 
