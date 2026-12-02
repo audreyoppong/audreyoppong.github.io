@@ -38,7 +38,7 @@ The project centered on two components, adapting the prosthetic hand geometry to
 
 My main success this semester was printing and assembling the adapted Phoenix Hand v3 hardware while verifying the four-stage circuit response in Tinkercad. I plan to complete physical breadboard assembly, integrate the wired circuit onto the prosthetic hand, and test real-world responsiveness next. Completing this project reinforced my interest in closed-loop systems, embedded programming, and human-centered neurotechnology that aligns with my threads. I plan to keep expanding this prototype moving forward and use my knowledge from this project to inform future research in prosthetic design, sensory feedback restoration, and brain-machine interfaces.
 
-#####Remaining skills
+##### Remaining skills
 **Hardware Troubleshooting, Breadboard Circuit Assembly, Soldering**
 
 ![Adapted Phoenix Hand v3 Prosthetic Prototype](assets/img/Prosthetic%20Hand.png)
