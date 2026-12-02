@@ -8,7 +8,7 @@ subtitle: What I've been working on
 #### The Problem: Sensory Restoration
 While body-powered prosthetics offer more control than traditional passive devices, they still don't provide feedback to the user. This is a significant barrier to __embodiment__ (feeling an external device as part of one's body) that limits a prosthetics user's dexterity and ultimate quality of life. Through my ECE 1100 Discovery Project, I sought ways to provide communication from the device to the user and build foundational Electrical and Computer Engineering skills. My starting idea was starting idea was to build a low-cost, closed-loop sensory feedback prototype that measures grip pressure on a prosthetic finger and communicates it back to the user.
 
-![Haptic Sensory Feedback Circuit Overview](assets/img/Discovery%20Project%20General%20Image%20.png)
+![Haptic Sensory Feedback Circuit Overview](/assets/img/Discovery%20Project%20General%20Image%20.png)
 
 My starting idea was to build a closed-loop sensory feedback prototype for prosthetic limbs. Using the e-NABLE Phoenix Hand v3 for the foundation, my concept mounts a Force-Sensitive Resistor (FSR) on a 3D-printed finger and links it to an Arduino Uno microcontroller to measure applied grip pressure. The system translates this pressure into dual user feedback through a coin vibration motor (driven via PWM with an NPN transistor and flyback diode) that buzzes with variable intensity based on force and an RGB LED that changes color based on grip strength. Together, these outputs offer tactile and visual cues as applied force shifts between pressure zones.
 
@@ -21,18 +21,18 @@ The project centered on two components, adapting the prosthetic hand geometry to
    
 <table>
   <tr>
-    <td><img src="assets/img/TinkerCAD%20Circuit%20Phase%201.png" alt="Phase 1: Minimal Pressure Applied"></td>
-    <td><img src="assets/img/TinkerCAD%20Circuit%20Phase%202.png" alt="Phase 2: Light Pressure Applied"></td>
+    <td><img src="/assets/img/TinkerCAD%20Circuit%20Phase%201.png" alt="Phase 1: Minimal Pressure Applied"></td>
+    <td><img src="/assets/img/TinkerCAD%20Circuit%20Phase%202.png" alt="Phase 2: Light Pressure Applied"></td>
   </tr>
   <tr>
-    <td><img src="assets/img/TinkerCAD%20Circuit%20Phase%203.png" alt="Phase 3: Moderate Pressure Applied"></td>
-    <td><img src="assets/img/TinkerCAD%20Circuit%20Phase%204.png" alt="Phase 4: Heavy Pressure Applied"></td>
+    <td><img src="/assets/img/TinkerCAD%20Circuit%20Phase%203.png" alt="Phase 3: Moderate Pressure Applied"></td>
+    <td><img src="/assets/img/TinkerCAD%20Circuit%20Phase%204.png" alt="Phase 4: Heavy Pressure Applied"></td>
   </tr>
 </table>
 
 ##### Skills learned
 **Embedded C++ and Arduino Uno:** Using Youtube tutorials and [Adafruit](https://learn.adafruit.com/), I learned how the Arduino worked and got a general grasp of C++. Specifically, I learned how to read analog sensor values, constrain and map pressure readings to the PWM output, color RGB color states, and print serial telemetry, building on prior Java knowledge to write structured control logic. 
-![Arduino C++ Control Code](assets/img/C++%20Code.png)
+![Arduino C++ Control Code](/assets/img/C++%20Code.png)
 
 #### The Outcome
 
@@ -41,4 +41,4 @@ My main success this semester was printing and assembling the adapted Phoenix Ha
 ##### Remaining skills
 **Hardware Troubleshooting, Breadboard Circuit Assembly, Soldering**
 
-![Adapted Phoenix Hand v3 Prosthetic Prototype](assets/img/Prosthetic%20Hand.png)
+![Adapted Phoenix Hand v3 Prosthetic Prototype](/assets/img/Prosthetic%20Hand.png)
