@@ -6,7 +6,7 @@ subtitle: What I've been working on
 
 ## Fall 2026: Haptic Sensory Feedback System for Prosthetic Grip Sensing
 #### The Problem: Sensory Restoration
-While body-powered prosthetics offer more control than traditional passive devices, they still lack feedback to the user. This is a significant barrier to __embodiment__ (the acceptance of an external device as part of one's body) and a prosthetics user's ultimate quality of life. Through this discovery project, I sought ways to provide more precise communication from the device to the user and build foundational Electrical and Computer Engineering skills. 
+While body-powered prosthetics offer more control than traditional passive devices, they still don't provide feedback to the user. This is a significant barrier to __embodiment__ (the acceptance of an external device as part of one's body) and a prosthetics user's ultimate quality of life. Through this discovery project, I sought ways to provide communication from the device to the user and build foundational Electrical and Computer Engineering skills. 
 
 My solution is a closed-loop sensory feedback prototype for prosthetic limbs. Basing the limb on the e-NABLE Phoenix Hand v3, the final product mounts a Force-Sensitive Resistor on a 3D-printed finger and links it to an Arduino microcontroller to measure applied grip pressure. The system translates this pressure into dual user feedback through a coin vibration motor that buzzes with variable intensity based on force and an RGB LED that changes color to give visual feedback based on grip strength.
 
