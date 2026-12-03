@@ -6,7 +6,7 @@ subtitle: What I've been working on
 
 ## Fall 2026: Haptic Sensory Feedback System for Prosthetic Grip Sensing
 #### The Problem: Sensory Restoration
-While body-powered prosthetics offer more control than traditional passive devices, they still don't provide feedback to the user. This is a significant barrier to __embodiment__ (feeling an external device as part of one's body) that limits a prosthetics user's dexterity and ultimate quality of life. Through my ECE 1100 Discovery Project, I sought ways to provide communication from the device to the user and build foundational Electrical and Computer Engineering skills. My starting idea was starting idea was to build a low-cost, closed-loop sensory feedback prototype that measures grip pressure on a prosthetic finger and communicates it back to the user.
+While body-powered prosthetics offer more control than traditional passive devices, they still don't provide feedback to the user. This is a significant barrier to __embodiment__ (feeling an external device as part of one's body) that limits a prosthetics user's dexterity and ultimate quality of life. Through my ECE 1100 Discovery Project, I sought ways to provide communication from the device to the user and build foundational Electrical and Computer Engineering skills. 
 
 ![Haptic Sensory Feedback Circuit Overview](/assets/img/Discovery%20Project%20General%20Image%20.png)
 
